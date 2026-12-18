@@ -1,0 +1,16 @@
+{
+  "id": "paris-baguette-psi",
+  "name": "巴黎贝甜门店月结助手月结",
+  "version": "1.0.0",
+  "description": "按本店流程整理当月资料，生成月结结果并说明异常。",
+  "defaultEnabled": true,
+  "triggerTerms": [
+    "巴黎贝甜",
+    "烘焙月结",
+    "26日至25日",
+    "食品盘点",
+    "物耗盘点",
+    "空白采购模板"
+  ],
+  "requiredCapabilities": []
+}

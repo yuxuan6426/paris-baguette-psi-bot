@@ -1,0 +1,109 @@
+{
+  "version": 1,
+  "paris_baguette": {
+    "display_name": "巴黎贝甜",
+    "period_mode": "cutoff_26_25",
+    "revenue_label": "面包",
+    "food_cost_label": "面包",
+    "consumable_cost_label": "物耗",
+    "has_freight_row": false,
+    "expense_items": [
+      {
+        "name": "电费",
+        "default_remark": ""
+      },
+      {
+        "name": "水费",
+        "default_remark": ""
+      },
+      {
+        "name": "电信费",
+        "default_remark": ""
+      },
+      {
+        "name": "管理费用-物耗",
+        "default_remark": ""
+      },
+      {
+        "name": "工资",
+        "default_remark": ""
+      }
+    ],
+    "food_categories": [
+      "食品",
+      "食品类",
+      "原料",
+      "冷冻半成品",
+      "面包",
+      "蛋糕",
+      "饮品原料",
+      "乳制品",
+      "烘焙原料"
+    ],
+    "consumable_categories": [
+      "物耗",
+      "物耗类",
+      "材料",
+      "包材",
+      "耗材",
+      "包装材料",
+      "器具",
+      "低值易耗"
+    ],
+    "food_code_prefixes": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "consumable_code_prefixes": [
+      "6",
+      "7",
+      "8",
+      "9"
+    ],
+    "ambiguous_categories": [],
+    "ambiguous_code_prefixes": [],
+    "food_name_keywords": [
+      "面包",
+      "曲奇",
+      "饼干",
+      "蛋糕",
+      "牛奶",
+      "奶油",
+      "咖啡豆",
+      "果酱",
+      "半成品",
+      "吐司",
+      "慕斯",
+      "芝士",
+      "三明治",
+      "沙拉",
+      "饮品",
+      "饮料",
+      "糖浆"
+    ],
+    "consumable_name_keywords": [
+      "袋",
+      "盒",
+      "叉",
+      "勺",
+      "纸托",
+      "口罩",
+      "贴纸",
+      "腰封",
+      "隔板",
+      "杯",
+      "盖",
+      "吸管",
+      "纸巾",
+      "手套",
+      "打包",
+      "蛋糕托",
+      "小包",
+      "蜡烛",
+      "包装"
+    ]
+  }
+}
